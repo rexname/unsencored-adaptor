@@ -1,0 +1,17 @@
+.env
+# Virtual environment
+.venv/
+venv/
+ENV/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Cython debug
+cython_debug/
+
+.log

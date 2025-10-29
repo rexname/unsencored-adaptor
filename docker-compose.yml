@@ -1,0 +1,19 @@
+services:
+  modelslab-api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: modelslab-api
+    env_file:
+      - .env
+    ports:
+      - "8804:8804"
+    volumes:
+      - ./:/app
+    restart: unless-stopped
+    networks:
+      - web
+
+networks:
+  web:
+    external: true
